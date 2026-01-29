@@ -1,0 +1,50 @@
+# OSX
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Xcode
+ios/build/
+ios/Pods/
+ios/*.xcworkspace
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcodeproj/project.xcworkspace/
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/*.iml
+android/.idea/
+
+# Bundle artifacts
+*.jsbundle
+*.bundle
+
+# Ruby / CocoaPods
+ios/Podfile.lock
+vendor/
+
+# Env
+.env
+.env.*
+
+# Testing
+coverage/
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# Build outputs
+*.apk
+*.aab
+*.ipa
